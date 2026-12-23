@@ -106,7 +106,16 @@ export const Slide8Recap: React.FC<SlideProps> = ({
               <span className="text-[26px] font-bold leading-none tracking-[-0.03em] text-slate-800 tabular-nums">
                 {streakValue}d
               </span>
-              <Flame className="h-5 w-5 text-slate-500" strokeWidth={1.8} />
+              <Flame
+                className="h-5 w-5 shrink-0"
+                style={{
+                  color: '#F97316',
+                  filter: 'drop-shadow(0 2px 5px rgba(249, 115, 22, 0.32))',
+                }}
+                fill="#FDBA74"
+                fillOpacity={0.48}
+                strokeWidth={1.9}
+              />
             </div>
             <span className="mt-2 text-[13px] font-medium text-slate-500">Streak</span>
           </motion.div>
@@ -148,7 +157,7 @@ export const Slide8Recap: React.FC<SlideProps> = ({
       {isExport ? (
         <div className="flex h-[54px] w-full items-center justify-center text-center">
           <span className="text-[12.5px] font-medium tracking-[0.01em] text-slate-400">
-            {stats.year} Jira Wrapped · Built privately in-browser
+            {stats.year} Jira Wrapped
           </span>
         </div>
       ) : (
